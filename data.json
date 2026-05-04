@@ -1,0 +1,32 @@
+{
+  "contact": {
+    "fullName": "Ayaz Parbtani",
+    "title": "Founder & Builder",
+    "phone": "3058047761",
+    "whatsapp": "+1 (555) 123-4567",
+    "email1": "support@venzaura.com",
+    "email2": "business@example.com",
+    "website": "www.venzaura.com",
+    "notes": "Building digital solutions"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Projects",
+      "count": 5,
+      "color": "blue"
+    },
+    {
+      "id": 2,
+      "name": "Businesses",
+      "count": 2,
+      "color": "purple"
+    },
+    {
+      "id": 3,
+      "name": "Users",
+      "count": 150,
+      "color": "green"
+    }
+  ]
+}
